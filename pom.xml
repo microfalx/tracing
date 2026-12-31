@@ -30,7 +30,7 @@
     <parent>
         <groupId>net.microfalx</groupId>
         <artifactId>pom</artifactId>
-        <version>1.0.22</version>
+        <version>1.1.2</version>
     </parent>
 
     <name>Tracing</name>
@@ -65,7 +65,7 @@
 
     <properties>
         <java.version>11</java.version>
-        <bom.version>1.0.26</bom.version>
+        <bom.version>1.1.0</bom.version>
         <lang.version>1.0.4</lang.version>
         <metrics.version>1.0.2</metrics.version>
     </properties>
